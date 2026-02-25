@@ -1,5 +1,5 @@
 # Heat Diffusion Simulation
-- A 2D and 1D heat diffusion simulator built in Python/NumPy. Built as a foundational learning project.
+A physical 3D printed model of heat diffusion and 2D/1D simulation with Numpy. Built as a foundational learning project.
 
 ## Progress
 - Created Normalized/Copper templates using matplotlib/Numpy
