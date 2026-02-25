@@ -2,9 +2,8 @@
 A physical 3D printed model of heat diffusion and 2D simulation with Numpy. Built as a foundational learning project.
 
 ## Progress
-- Created Normalized/Copper templates using matplotlib/Numpy
-- Developing configurations for different materials
-- Creating 3D model
+- Updating simulations to be able to have options/sliders etc.
+- Creating 3D model/physical testing
 
 ---
 
